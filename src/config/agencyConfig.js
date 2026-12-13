@@ -19,10 +19,10 @@ export const agencyConfig = {
   },
   contact: {
     // International format without '+' or spaces (used in https://wa.me/<number>)
-    whatsappNumber: env.VITE_WHATSAPP_NUMBER || '919876543210',
-    phoneDisplay: env.VITE_CONTACT_PHONE || '+91 98765 43210',
-    phoneHref: `tel:${(env.VITE_CONTACT_PHONE || '+919876543210').replace(/\s+/g, '')}`,
-    email: env.VITE_CONTACT_EMAIL || 'hello@webnovastudio.in',
+    whatsappNumber: env.VITE_WHATSAPP_NUMBER || '91 7398178379',
+    phoneDisplay: env.VITE_CONTACT_PHONE || '+91 7398178379',
+    phoneHref: `tel:${(env.VITE_CONTACT_PHONE || '+917398178379').replace(/\s+/g, '')}`,
+    email: env.VITE_CONTACT_EMAIL || 'adityarathour211660@gmail.com',
     workingHours: 'Mon – Sat, Flexible Global Timezones (IST / GMT / EST)',
     defaultWhatsAppMessage:
       'Hi WebNova Studio, I would like a free consultation and USD quote for a new website project.',
